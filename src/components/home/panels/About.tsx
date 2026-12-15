@@ -17,7 +17,7 @@ export function About() {
         <dt className="mono">Writes</dt>
         <dd>C/C++ · TypeScript/JavaScript · Rust · Shell · RISC-V ASM</dd>
         <dt className="mono">Setup</dt>
-        <dd>Neovim · Ghostty · yabai + skhd · SF Mono</dd>
+        <dd>Neovim · Ghostty · Rift · SF Mono</dd>
       </dl>
     </div>
   );
